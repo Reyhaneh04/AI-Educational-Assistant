@@ -1,0 +1,493 @@
+{
+  "report_name": "Day 75 Initial Retrieval Benchmark",
+  "dataset": "evaluation_datasets\\day75_reference_dataset.json",
+  "retrieval_method": "Dense + BM25 + Reciprocal Rank Fusion",
+  "evaluation_method": "Page-based relevance",
+  "top_k": 10,
+  "overall_metrics": {
+    "total_questions": 12,
+    "recall_at_5": 0.8333,
+    "recall_at_10": 0.8333,
+    "mrr": 0.75,
+    "successful_retrievals": 10,
+    "misses": 2
+  },
+  "language_metrics": {
+    "en": {
+      "total_questions": 6,
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "mrr": 0.8333,
+      "successful_retrievals": 6,
+      "misses": 0
+    },
+    "fa": {
+      "total_questions": 6,
+      "recall_at_5": 0.6667,
+      "recall_at_10": 0.6667,
+      "mrr": 0.6667,
+      "successful_retrievals": 4,
+      "misses": 2
+    }
+  },
+  "question_results": [
+    {
+      "id": "D75-EN-001",
+      "language": "en",
+      "category": "political_principles",
+      "question": "What are the positive principles of political practice?",
+      "gold_pages": [
+        1
+      ],
+      "retrieved_pages": [
+        1,
+        2,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "first_relevant_rank": 1,
+      "reciprocal_rank": 1.0,
+      "recall_at_5": 1,
+      "recall_at_10": 1,
+      "retrieved_chunk_ids": [
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_10",
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_42",
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_11",
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_7",
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_4",
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_28",
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_5",
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_2",
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_15",
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_9"
+      ],
+      "status": "SUCCESS"
+    },
+    {
+      "id": "D75-FA-001",
+      "language": "fa",
+      "category": "political_principles",
+      "question": "???? ???? ?? ?????? ????? ?? ?????? ??????",
+      "gold_pages": [
+        1
+      ],
+      "retrieved_pages": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "first_relevant_rank": 1,
+      "reciprocal_rank": 1.0,
+      "recall_at_5": 1,
+      "recall_at_10": 1,
+      "retrieved_chunk_ids": [
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_3",
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_6",
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_4",
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_1",
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_12",
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_16",
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_2",
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_24",
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_5",
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_13"
+      ],
+      "status": "SUCCESS"
+    },
+    {
+      "id": "D75-EN-002",
+      "language": "en",
+      "category": "consultation",
+      "question": "How does consultation improve political decisions?",
+      "gold_pages": [
+        1
+      ],
+      "retrieved_pages": [
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1
+      ],
+      "first_relevant_rank": 2,
+      "reciprocal_rank": 0.5,
+      "recall_at_5": 1,
+      "recall_at_10": 1,
+      "retrieved_chunk_ids": [
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_42",
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_13",
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_15",
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_14",
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_2",
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_10",
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_29",
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_7",
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_4",
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_5"
+      ],
+      "status": "SUCCESS"
+    },
+    {
+      "id": "D75-FA-002",
+      "language": "fa",
+      "category": "consultation",
+      "question": "????? ????? ????????? ????? ?? ????? ???????",
+      "gold_pages": [
+        1
+      ],
+      "retrieved_pages": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "first_relevant_rank": 1,
+      "reciprocal_rank": 1.0,
+      "recall_at_5": 1,
+      "recall_at_10": 1,
+      "retrieved_chunk_ids": [
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_3",
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_6",
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_4",
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_12",
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_1",
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_2",
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_16",
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_13",
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_5",
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_24"
+      ],
+      "status": "SUCCESS"
+    },
+    {
+      "id": "D75-EN-003",
+      "language": "en",
+      "category": "freedom",
+      "question": "What limits should be placed on freedom?",
+      "gold_pages": [
+        1
+      ],
+      "retrieved_pages": [
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "first_relevant_rank": 1,
+      "reciprocal_rank": 1.0,
+      "recall_at_5": 1,
+      "recall_at_10": 1,
+      "retrieved_chunk_ids": [
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_18",
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_17",
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_9",
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_42",
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_19",
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_2",
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_22",
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_11",
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_7",
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_23"
+      ],
+      "status": "SUCCESS"
+    },
+    {
+      "id": "D75-FA-003",
+      "language": "fa",
+      "category": "freedom",
+      "question": "?? ???????????? ???? ???? ????? ?? ??? ????? ????",
+      "gold_pages": [
+        1
+      ],
+      "retrieved_pages": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "first_relevant_rank": 1,
+      "reciprocal_rank": 1.0,
+      "recall_at_5": 1,
+      "recall_at_10": 1,
+      "retrieved_chunk_ids": [
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_3",
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_6",
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_4",
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_1",
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_12",
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_16",
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_2",
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_13",
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_5",
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_24"
+      ],
+      "status": "SUCCESS"
+    },
+    {
+      "id": "D75-EN-004",
+      "language": "en",
+      "category": "wisdom",
+      "question": "What is the difference between theoretical and practical wisdom?",
+      "gold_pages": [
+        2
+      ],
+      "retrieved_pages": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        2,
+        1,
+        1
+      ],
+      "first_relevant_rank": 2,
+      "reciprocal_rank": 0.5,
+      "recall_at_5": 1,
+      "recall_at_10": 1,
+      "retrieved_chunk_ids": [
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_27",
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_28",
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_42",
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_29",
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_30",
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_2",
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_25",
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_32",
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_13",
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_11"
+      ],
+      "status": "SUCCESS"
+    },
+    {
+      "id": "D75-FA-004",
+      "language": "fa",
+      "category": "wisdom",
+      "question": "????? ??? ???? ? ??? ???? ?????",
+      "gold_pages": [
+        2
+      ],
+      "retrieved_pages": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "first_relevant_rank": null,
+      "reciprocal_rank": 0.0,
+      "recall_at_5": 0,
+      "recall_at_10": 0,
+      "retrieved_chunk_ids": [
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_3",
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_6",
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_4",
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_12",
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_1",
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_2",
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_16",
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_5",
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_13",
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_24"
+      ],
+      "status": "MISS"
+    },
+    {
+      "id": "D75-EN-005",
+      "language": "en",
+      "category": "mercy_forbearance",
+      "question": "How are mercy and forbearance expressed in human behavior?",
+      "gold_pages": [
+        1,
+        2
+      ],
+      "retrieved_pages": [
+        1,
+        2,
+        2,
+        2,
+        1,
+        1,
+        2,
+        1,
+        1,
+        2
+      ],
+      "first_relevant_rank": 1,
+      "reciprocal_rank": 1.0,
+      "recall_at_5": 1,
+      "recall_at_10": 1,
+      "retrieved_chunk_ids": [
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_25",
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_33",
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_32",
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_34",
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_2",
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_21",
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_42",
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_19",
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_17",
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_37"
+      ],
+      "status": "SUCCESS"
+    },
+    {
+      "id": "D75-FA-005",
+      "language": "fa",
+      "category": "mercy_forbearance",
+      "question": "???? ? ??????? ????? ?? ????? ????? ???? ???? ????????",
+      "gold_pages": [
+        1,
+        2
+      ],
+      "retrieved_pages": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "first_relevant_rank": 1,
+      "reciprocal_rank": 1.0,
+      "recall_at_5": 1,
+      "recall_at_10": 1,
+      "retrieved_chunk_ids": [
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_3",
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_6",
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_4",
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_1",
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_12",
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_2",
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_16",
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_5",
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_24",
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_20"
+      ],
+      "status": "SUCCESS"
+    },
+    {
+      "id": "D75-EN-006",
+      "language": "en",
+      "category": "corruption",
+      "question": "How can the pursuit of power lead to corruption?",
+      "gold_pages": [
+        2
+      ],
+      "retrieved_pages": [
+        2,
+        1,
+        2,
+        2,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1
+      ],
+      "first_relevant_rank": 1,
+      "reciprocal_rank": 1.0,
+      "recall_at_5": 1,
+      "recall_at_10": 1,
+      "retrieved_chunk_ids": [
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_39",
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_11",
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_40",
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_42",
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_7",
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_4",
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_5",
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_37",
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_9",
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_6"
+      ],
+      "status": "SUCCESS"
+    },
+    {
+      "id": "D75-FA-006",
+      "language": "fa",
+      "category": "corruption",
+      "question": "???????? ???? ????? ???????? ?? ???? ???? ????",
+      "gold_pages": [
+        2
+      ],
+      "retrieved_pages": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "first_relevant_rank": null,
+      "reciprocal_rank": 0.0,
+      "recall_at_5": 0,
+      "recall_at_10": 0,
+      "retrieved_chunk_ids": [
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_3",
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_6",
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_4",
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_1",
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_12",
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_2",
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_16",
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_13",
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_24",
+        "ba8b54dc576e43d7a8d1f9c469bca66b_chunk_5"
+      ],
+      "status": "MISS"
+    }
+  ]
+}

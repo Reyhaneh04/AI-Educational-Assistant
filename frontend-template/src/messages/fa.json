@@ -1,0 +1,1350 @@
+﻿{
+  "common": {
+    "home": "خانه",
+    "edit": "ویرایش",
+    "close": "بستن",
+    "saveChanges": "ذخیره تغییرات",
+    "viewMore": "مشاهده بیشتر",
+    "delete": "حذف",
+    "filter": "فیلتر",
+    "seeAll": "مشاهده همه",
+    "confirm": "تأیید",
+    "cancel": "لغو"
+  },
+  "sidebar": {
+    "groups": {
+      "menu": "منو",
+      "support": "پشتیبانی",
+      "others": "سایر موارد"
+    },
+    "badges": {
+      "new": "جدید",
+      "pro": "حرفه‌ای"
+    },
+    "items": {
+      "dashboard": "داشبورد",
+      "ecommerceHome": "نمای کلی داشبورد",
+      "educationalDocuments": "اسناد آموزشی",
+      "uploadDocument": "بارگذاری سند",
+      "chatWithDocuments": "گفت‌وگو با اسناد",
+      "educationalTools": "ابزارهای آموزشی",
+      "questionHistory": "تاریخچه پرسش‌ها",
+      "analytics": "تحلیل و آمار",
+      "marketing": "بازاریابی",
+      "crm": "مدیریت ارتباط با مشتری",
+      "stocks": "سهام",
+      "saas": "نرم‌افزار به‌عنوان سرویس",
+      "logistics": "لجستیک",
+      "ai": "هوش مصنوعی",
+      "sales": "فروش",
+      "finance": "امور مالی",
+      "aiAssistant": "دستیار هوشمند",
+      "textGenerator": "تولید متن",
+      "imageGenerator": "تولید تصویر",
+      "codeGenerator": "تولید کد",
+      "videoGenerator": "تولید ویدئو",
+      "aiSettings": "تنظیمات هوش مصنوعی",
+      "ecommerce": "تجارت الکترونیک",
+      "products": "محصولات",
+      "addProduct": "افزودن محصول",
+      "billing": "صورتحساب",
+      "invoices": "فاکتورها",
+      "singleInvoice": "جزئیات فاکتور",
+      "createInvoice": "ایجاد فاکتور",
+      "transactions": "تراکنش‌ها",
+      "singleTransaction": "جزئیات تراکنش",
+      "calendar": "تقویم",
+      "userProfile": "پروفایل کاربر",
+      "profileOverview": "نمای کلی پروفایل",
+      "task": "وظیفه",
+      "taskList": "فهرست",
+      "kanban": "کانبان",
+      "forms": "فرم‌ها",
+      "formElements": "عناصر فرم",
+      "formLayout": "چیدمان فرم",
+      "tables": "جدول‌ها",
+      "basicTables": "جدول‌های پایه",
+      "dataTables": "جدول‌های داده",
+      "pages": "صفحات",
+      "fileManager": "مدیریت فایل‌ها",
+      "pricingTables": "جدول‌های قیمت‌گذاری",
+      "faq": "سؤالات متداول",
+      "apiKeys": "کلیدهای API",
+      "integrations": "یکپارچه‌سازی‌ها",
+      "blankPage": "صفحه خالی",
+      "error404": "خطای ۴۰۴",
+      "error500": "خطای ۵۰۰",
+      "error503": "خطای ۵۰۳",
+      "comingSoon": "به‌زودی",
+      "maintenance": "تعمیر و نگهداری",
+      "successPage": "صفحه موفقیت",
+      "layouts": "چیدمان‌ها",
+      "layoutOne": "چیدمان اول",
+      "layoutTwo": "چیدمان دوم",
+      "layoutThree": "چیدمان سوم",
+      "layoutFour": "چیدمان چهارم",
+      "layoutFive": "چیدمان پنجم",
+      "layoutSix": "چیدمان ششم",
+      "charts": "نمودارها",
+      "lineChart": "نمودار خطی",
+      "barChart": "نمودار میله‌ای",
+      "pieChart": "نمودار دایره‌ای",
+      "radarChart": "نمودار راداری",
+      "radialChart": "نمودار شعاعی",
+      "maps": "نقشه‌ها",
+      "mapsGoogle": "نقشه‌ها",
+      "vectorMap": "نقشه وکتوری",
+      "uiElements": "عناصر رابط کاربری",
+      "alerts": "هشدارها",
+      "avatar": "آواتار",
+      "badge": "نشان",
+      "breadcrumb": "مسیر راهنما",
+      "buttons": "دکمه‌ها",
+      "buttonsGroup": "گروه دکمه‌ها",
+      "cards": "کارت‌ها",
+      "carousel": "اسلایدر",
+      "dropdowns": "فهرست‌های کشویی",
+      "images": "تصاویر",
+      "links": "پیوندها",
+      "listView": "نمای فهرست",
+      "dialogs": "پنجره‌های محاوره‌ای",
+      "notificationUi": "اعلان",
+      "pagination": "صفحه‌بندی",
+      "popovers": "پنجره‌های شناور",
+      "progressbar": "نوار پیشرفت",
+      "ribbons": "نوارهای تزئینی",
+      "spinners": "نشانگرهای بارگذاری",
+      "tabs": "زبانه‌ها",
+      "tooltips": "راهنماهای شناور",
+      "videos": "ویدئوها",
+      "authentication": "احراز هویت",
+      "signIn": "ورود",
+      "signUp": "ثبت‌نام",
+      "resetPassword": "بازیابی رمز عبور",
+      "twoStepVerification": "تأیید دومرحله‌ای",
+      "chat": "گفت‌وگو",
+      "supportMenu": "پشتیبانی",
+      "supportList": "فهرست درخواست‌های پشتیبانی",
+      "supportReply": "پاسخ به درخواست پشتیبانی",
+      "email": "ایمیل",
+      "inbox": "صندوق ورودی",
+      "inboxDetails": "جزئیات",
+      "hr": "منابع انسانی",
+      "emptyState": "وضعیت خالی",
+      "variants01": "گونه ۱",
+      "variants02": "گونه ۲",
+      "variants03": "گونه ۳",
+      "variants04": "گونه ۴",
+      "variants05": "گونه ۵",
+      "adminPanel": "پنل مدیریت"
+    },
+    "widget": {
+      "title": "قالب داشبورد مبتنی بر Tailwind CSS",
+      "description": "قالب مدیریتی Tailwind CSS با بیش از ۵۰۰ مؤلفه و صفحه رابط کاربری.",
+      "purchaseNow": "خرید"
+    }
+  },
+  "header": {
+    "searchPlaceholder": "جست‌وجو یا واردکردن دستور...",
+    "toggleSidebar": "باز و بسته کردن نوار کناری",
+    "notifications": {
+      "title": "اعلان‌ها",
+      "requestsPermission": "درخواست مجوز تغییر را دارد",
+      "project": "پروژه",
+      "minAgo": "{count} دقیقه پیش",
+      "hrAgo": "{count} ساعت پیش",
+      "viewAll": "مشاهده همه اعلان‌ها"
+    }
+  },
+  "userDropdown": {
+    "myProfile": "پروفایل من",
+    "accountSettings": "تنظیمات حساب کاربری",
+    "support": "پشتیبانی",
+    "language": "زبان",
+    "signOut": "خروج"
+  },
+  "ecommerce": {
+    "title": "داشبورد تجارت الکترونیک",
+    "metrics": {
+      "customers": "مشتریان",
+      "orders": "سفارش‌ها"
+    },
+    "months": {
+      "jan": "ژانویه",
+      "feb": "فوریه",
+      "mar": "مارس",
+      "apr": "آوریل",
+      "may": "مه",
+      "jun": "ژوئن",
+      "jul": "ژوئیه",
+      "aug": "اوت",
+      "sep": "سپتامبر",
+      "oct": "اکتبر",
+      "nov": "نوامبر",
+      "dec": "دسامبر"
+    },
+    "monthlySales": {
+      "title": "فروش ماهانه",
+      "series": "فروش"
+    },
+    "monthlyTarget": {
+      "title": "هدف ماهانه",
+      "subtitle": "هدف تعیین‌شده برای هر ماه",
+      "earned": "امروز {amount} درآمد کسب کرده‌اید که از ماه گذشته بیشتر است. به همین روند خوب ادامه دهید!",
+      "target": "هدف",
+      "revenue": "درآمد",
+      "today": "امروز"
+    },
+    "statistics": {
+      "title": "آمار",
+      "subtitle": "هدف تعیین‌شده برای هر ماه",
+      "overview": "نمای کلی",
+      "sales": "فروش",
+      "revenue": "درآمد",
+      "monthly": "ماهانه",
+      "quarterly": "سه‌ماهه",
+      "annually": "سالانه",
+      "selectDateRange": "انتخاب بازه زمانی"
+    },
+    "recentOrders": {
+      "title": "سفارش‌های اخیر",
+      "products": "محصولات",
+      "category": "دسته‌بندی",
+      "price": "قیمت",
+      "status": "وضعیت",
+      "variants": "{count, plural, one {# گونه} other {# گونه}}",
+      "categories": {
+        "laptop": "لپ‌تاپ",
+        "watch": "ساعت",
+        "smartphone": "تلفن هوشمند",
+        "electronics": "لوازم الکترونیکی",
+        "accessories": "لوازم جانبی"
+      },
+      "statuses": {
+        "delivered": "تحویل‌شده",
+        "pending": "در انتظار",
+        "canceled": "لغوشده"
+      }
+    },
+    "demographic": {
+      "title": "ویژگی‌های جمعیت‌شناختی مشتریان",
+      "subtitle": "تعداد مشتریان بر اساس کشور",
+      "customers": "{count} مشتری",
+      "usa": "ایالات متحده",
+      "france": "فرانسه",
+      "yemen": "یمن",
+      "uk": "بریتانیا"
+    }
+  },
+  "analytics": {
+    "metrics": {
+      "uniqueVisitors": "بازدیدکنندگان منحصربه‌فرد",
+      "totalPageviews": "مجموع بازدید صفحات",
+      "bounceRate": "نرخ خروج",
+      "visitDuration": "مدت بازدید",
+      "vsLastMonth": "در مقایسه با ماه گذشته"
+    },
+    "barChart": {
+      "title": "تحلیل و آمار",
+      "subtitle": "آمار بازدیدکنندگان در ۳۰ روز گذشته",
+      "twelveMonths": "۱۲ ماه",
+      "thirtyDays": "۳۰ روز",
+      "sevenDays": "۷ روز",
+      "twentyFourHours": "۲۴ ساعت",
+      "visitors": "بازدیدکنندگان"
+    },
+    "topChannels": {
+      "title": "برترین کانال‌ها",
+      "source": "منبع",
+      "visitors": "بازدیدکنندگان",
+      "channelsReport": "گزارش کانال‌ها"
+    },
+    "topPages": {
+      "title": "برترین صفحات",
+      "source": "منبع",
+      "pageview": "بازدید صفحه",
+      "channelsReport": "گزارش کانال‌ها"
+    },
+    "activeUsers": {
+      "title": "کاربران فعال",
+      "liveVisitors": "بازدیدکنندگان آنلاین",
+      "avgDaily": "میانگین روزانه",
+      "avgWeekly": "میانگین هفتگی",
+      "avgMonthly": "میانگین ماهانه"
+    },
+    "acquisitionChannels": {
+      "title": "کانال‌های جذب",
+      "direct": "مستقیم",
+      "organic": "جست‌وجوی طبیعی",
+      "referral": "ارجاعی",
+      "total": "مجموع: ۱۲۰ هزار"
+    },
+    "session": {
+      "title": "نشست‌ها بر اساس دستگاه",
+      "total": "مجموع"
+    },
+    "recentOrders": {
+      "title": "سفارش‌های اخیر",
+      "products": "محصولات",
+      "category": "دسته‌بندی",
+      "country": "کشور",
+      "cr": "نرخ تبدیل",
+      "value": "ارزش",
+      "categories": {
+        "uiKits": "کیت‌های رابط کاربری",
+        "templates": "قالب‌ها",
+        "saas": "نرم‌افزار به‌عنوان سرویس"
+      },
+      "crDashboard": "داشبورد"
+    }
+  },
+  "notFound": {
+    "error": "خطا",
+    "message": "به نظر می‌رسد صفحه موردنظر شما پیدا نمی‌شود!",
+    "backHome": "بازگشت به صفحه اصلی"
+  },
+  "marketing": {
+    "metrics": {
+      "avgClientRating": "میانگین امتیاز مشتریان",
+      "instagramFollowers": "دنبال‌کنندگان اینستاگرام",
+      "totalRevenue": "مجموع درآمد",
+      "vsLastMonth": "در مقایسه با ماه گذشته"
+    },
+    "impressionChart": {
+      "title": "نمایش و ترافیک داده‌ها",
+      "totalRevenue": "مجموع درآمد",
+      "sales": "فروش",
+      "revenue": "درآمد",
+      "selectDateRange": "انتخاب بازه زمانی"
+    },
+    "featuredCampaign": {
+      "title": "کمپین‌های ویژه",
+      "viewMore": "مشاهده بیشتر",
+      "delete": "حذف",
+      "products": "محصولات",
+      "campaign": "کمپین",
+      "status": "وضعیت",
+      "adsCampaign": "کمپین تبلیغاتی",
+      "campaigns": {
+        "growBrand": "با این روش برند خود را توسعه دهید...",
+        "betterIdeas": "ایده‌های بهتری خلق کنید...",
+        "increaseTraffic": "ترافیک وب‌سایت خود را افزایش دهید..."
+      },
+      "statuses": {
+        "success": "موفق",
+        "pending": "در انتظار",
+        "failed": "ناموفق"
+      }
+    },
+    "trafficStats": {
+      "title": "آمار ترافیک",
+      "today": "امروز",
+      "week": "هفته",
+      "month": "ماه",
+      "viewMore": "مشاهده بیشتر",
+      "delete": "حذف",
+      "newSubscribers": "مشترکان جدید",
+      "conversionRate": "نرخ تبدیل",
+      "pageBounceRate": "نرخ خروج از صفحه",
+      "thenLastWeek": "در مقایسه با هفته گذشته",
+      "thanYesterday": "در مقایسه با دیروز",
+      "thanLastMonth": "در مقایسه با ماه گذشته",
+      "newSales": "فروش‌های جدید"
+    },
+    "trafficSource": {
+      "title": "برترین منابع ترافیک",
+      "viewMore": "مشاهده بیشتر",
+      "delete": "حذف",
+      "viewAll": "مشاهده همه"
+    }
+  },
+  "crm": {
+    "metrics": {
+      "activeDeal": "معاملات فعال",
+      "revenueTotal": "مجموع درآمد",
+      "closedDeals": "معاملات بسته‌شده",
+      "lastMonth": "ماه گذشته"
+    },
+    "statistics": {
+      "title": "آمار",
+      "subtitle": "هدف تعیین‌شده برای هر ماه",
+      "avgYearlyProfit": "میانگین سود سالانه",
+      "sales": "فروش",
+      "revenue": "درآمد",
+      "monthly": "ماهانه",
+      "quarterly": "سه‌ماهه",
+      "annually": "سالانه"
+    },
+    "estimatedRevenue": {
+      "title": "درآمد تخمینی",
+      "subtitle": "هدف تعیین‌شده برای هر ماه",
+      "goals": "اهداف ژوئن",
+      "marketing": "بازاریابی",
+      "sales": "فروش"
+    },
+    "salesCategory": {
+      "title": "دسته‌بندی فروش",
+      "affiliate": "همکاری در فروش",
+      "direct": "مستقیم",
+      "adsense": "ادسنس",
+      "affiliateProgram": "برنامه همکاری در فروش",
+      "directBuy": "خرید مستقیم",
+      "products": "محصولات",
+      "total": "مجموع",
+      "usedOf": "استفاده‌شده از"
+    },
+    "upcomingSchedule": {
+      "title": "برنامه‌های پیش‌رو",
+      "schedules": {
+        "item1": {
+          "title": "انتشارات تحلیل کسب‌وکار",
+          "description": "بررسی آینده مبتنی بر داده و ۶ مورد دیگر"
+        },
+        "item2": {
+          "title": "دوره فشرده کسب‌وکار",
+          "description": "تکنیک‌های دوره فشرده کسب‌وکار و ۲ مورد دیگر"
+        },
+        "item3": {
+          "title": "جلسه بررسی مشتریان",
+          "description": "بینش‌های حاصل از جلسه بررسی مشتریان و ۸ مورد دیگر"
+        }
+      }
+    },
+    "recentOrders": {
+      "title": "معاملات اخیر",
+      "searchPlaceholder": "جست‌وجو...",
+      "dealId": "شناسه معامله",
+      "customer": "مشتری",
+      "productService": "محصول/خدمت",
+      "dealValue": "ارزش معامله",
+      "closeDate": "تاریخ نهایی‌شدن",
+      "status": "وضعیت",
+      "action": "عملیات",
+      "products": {
+        "softwareLicense": "مجوز نرم‌افزار",
+        "cloudHosting": "میزبانی ابری",
+        "webDomain": "دامنه وب",
+        "sslCertificate": "گواهی SSL",
+        "premiumSupport": "پشتیبانی ویژه"
+      },
+      "statuses": {
+        "complete": "تکمیل‌شده",
+        "pending": "در انتظار",
+        "cancel": "لغو"
+      },
+      "noOrders": "هیچ معامله‌ای یافت نشد",
+      "noOrdersDescription": "برای یافتن مورد موردنظر، عبارت جست‌وجو یا فیلتر خود را تغییر دهید."
+    }
+  },
+  "stocks": {
+    "title": "سهام",
+    "dividend": {
+      "title": "سود سهام",
+      "series": "سود سهام",
+      "viewMore": "مشاهده بیشتر",
+      "delete": "حذف"
+    },
+    "portfolioPerformance": {
+      "title": "عملکرد سبد سرمایه‌گذاری",
+      "subtitle": "آمار عملکرد شما در هر ماه در اینجا نمایش داده می‌شود",
+      "series": "عملکرد سبد سرمایه‌گذاری",
+      "monthly": "ماهانه",
+      "quarterly": "سه‌ماهه",
+      "annually": "سالانه"
+    },
+    "trendingStocks": {
+      "title": "سهام پرطرفدار",
+      "shortStock": "فروش استقراضی سهام",
+      "buyStock": "خرید سهام"
+    },
+    "watchlist": {
+      "title": "فهرست پیگیری من",
+      "viewMore": "مشاهده بیشتر",
+      "delete": "حذف"
+    },
+    "latestTransactions": {
+      "title": "آخرین تراکنش‌ها",
+      "searchPlaceholder": "جست‌وجو...",
+      "table": {
+        "name": "نام",
+        "date": "تاریخ",
+        "price": "قیمت",
+        "category": "دسته‌بندی",
+        "status": "وضعیت"
+      },
+      "actions": {
+        "bought": "{symbol} خریداری شد",
+        "sell": "فروش {symbol}"
+      },
+      "categories": {
+        "finance": "امور مالی",
+        "technology": "فناوری",
+        "ecommerce": "تجارت الکترونیک",
+        "media": "رسانه‌های اجتماعی"
+      },
+      "statuses": {
+        "success": "موفق",
+        "pending": "در انتظار",
+        "failed": "ناموفق"
+      }
+    }
+  },
+  "aiDashboard": {
+    "stats": {
+      "users": "کاربران",
+      "projects": "پروژه‌ها",
+      "revenue": "درآمد",
+      "paidUsers": "کاربران پولی",
+      "last30Days": "۳۰ روز گذشته"
+    },
+    "userRevenue": {
+      "title": "آمار کاربران و درآمد",
+      "subtitle": "روند پیشرفت و میزان تعامل را به‌صورت ماهانه مشاهده کنید.",
+      "users": "کاربران",
+      "revenue": "درآمد",
+      "monthly": "ماهانه",
+      "quarterly": "سه‌ماهه",
+      "annually": "سالانه"
+    },
+    "apiToken": {
+      "title": "میزان استفاده از توکن‌های API",
+      "totalApiTokenUsed": "مجموع توکن‌های استفاده‌شده API",
+      "tokenUsed": "توکن استفاده‌شده",
+      "configuredKey": "{count, plural, one {# کلید API پیکربندی شده است} other {# کلید API پیکربندی شده‌اند}}",
+      "viewAllUsageDetails": "مشاهده جزئیات کامل استفاده"
+    },
+    "userAnalytics": {
+      "title": "تحلیل کاربران",
+      "subtitle": "بینش‌هایی درباره کاربران پلتفرم",
+      "totalUsers": "مجموع کاربران",
+      "freeUsers": "کاربران رایگان",
+      "paidUsers": "کاربران پولی",
+      "ofTotalUser": "از کل کاربران",
+      "thisMonth": "این ماه",
+      "fromLastMonth": "نسبت به ماه گذشته",
+      "thisYear": "امسال",
+      "fromLastYear": "نسبت به سال گذشته"
+    },
+    "projectAnalytics": {
+      "title": "تحلیل پروژه‌ها",
+      "subtitle": "مشاهده اطلاعات و جزئیات پروژه‌ها",
+      "totalProjects": "مجموع پروژه‌ها",
+      "today": "امروز",
+      "yesterday": "دیروز",
+      "projectCreated": "پروژه ایجاد شد",
+      "thisMonth": "این ماه",
+      "fromLastMonth": "نسبت به ماه گذشته",
+      "thisYear": "امسال",
+      "fromLastYear": "نسبت به سال گذشته"
+    },
+    "recentTransactions": {
+      "title": "تراکنش‌های اخیر",
+      "searchPlaceholder": "جست‌وجو...",
+      "filter": "فیلتر",
+      "noTransactions": "هیچ تراکنشی یافت نشد",
+      "noTransactionsDescription": "برای یافتن مورد موردنظر، عبارت جست‌وجو یا فیلتر خود را تغییر دهید.",
+      "table": {
+        "paidBy": "پرداخت‌کننده",
+        "packageName": "نام بسته",
+        "price": "قیمت",
+        "paidDate": "تاریخ پرداخت",
+        "status": "وضعیت",
+        "actions": "عملیات"
+      },
+      "packages": {
+        "starterMonthly": "طرح آغازین - ماهانه",
+        "growthYearly": "طرح رشد - سالانه",
+        "premiumMonthly": "طرح ویژه - ماهانه"
+      },
+      "statuses": {
+        "active": "فعال",
+        "expired": "منقضی‌شده"
+      },
+      "pagination": {
+        "previous": "قبلی",
+        "next": "بعدی",
+        "pageOf": "صفحه {current} از {total}"
+      }
+    }
+  },
+  "sales": {
+    "salesStats": {
+      "title": "داشبورد فروش",
+      "subtitle": "درآمد، عملکرد و رشد فروش را به‌صورت لحظه‌ای پیگیری کنید.",
+      "selectDateRange": "انتخاب بازه زمانی",
+      "export": "خروجی گرفتن",
+      "totalRevenue": "مجموع درآمد",
+      "totalSales": "مجموع فروش",
+      "conversionRate": "نرخ تبدیل",
+      "refundRate": "نرخ بازپرداخت",
+      "vsLastMonth": "در مقایسه با ماه گذشته",
+      "newSales": "فروش‌های جدید"
+    },
+    "userRevenueStats": {
+      "title": "آمار کاربران و درآمد",
+      "subtitle": "روند پیشرفت و میزان تعامل را به‌صورت ماهانه مشاهده کنید.",
+      "daily": "روزانه",
+      "weekly": "هفتگی",
+      "monthly": "ماهانه",
+      "onlineSales": "فروش آنلاین",
+      "offlineSales": "فروش حضوری"
+    },
+    "revenueChart": {
+      "title": "جزئیات درآمد",
+      "subtitle": "بینش‌ها و نمای کلی عملکرد درآمد",
+      "daily": "روزانه",
+      "weekly": "هفتگی",
+      "monthly": "ماهانه",
+      "online": "آنلاین",
+      "offline": "آفلاین"
+    },
+    "userRetention": {
+      "title": "ماندگاری کاربران",
+      "subtitle": "میزان تعامل کاربران در طول زمان",
+      "increasedVsLastWeek": "افزایش نسبت به هفته گذشته"
+    },
+    "salesByChannel": {
+      "title": "فروش بر اساس کانال",
+      "subtitle": "نمای کلی عملکرد کانال‌های فروش",
+      "increasedVsLastWeek": "افزایش نسبت به هفته گذشته",
+      "channels": {
+        "website": "وب‌سایت",
+        "email": "ایمیل",
+        "socialMedia": "رسانه‌های اجتماعی"
+      },
+      "table": {
+        "channels": "کانال‌ها",
+        "metric": "شاخص",
+        "total": "مجموع"
+      }
+    },
+    "salesByCountry": {
+      "title": "فروش بر اساس کشور",
+      "subtitle": "نمای کلی فروش در کشورهای مختلف",
+      "countries": {
+        "usa": "ایالات متحده آمریکا",
+        "france": "فرانسه",
+        "japan": "ژاپن",
+        "egypt": "مصر",
+        "germany": "آلمان"
+      }
+    },
+    "topProducts": {
+      "title": "محصولات برتر",
+      "searchPlaceholder": "جست‌وجو...",
+      "noProducts": "هیچ محصولی یافت نشد",
+      "noProductsDescription": "عبارت جست‌وجوی خود را تغییر دهید.",
+      "table": {
+        "productName": "نام محصول",
+        "productId": "شناسه محصول",
+        "category": "دسته‌بندی",
+        "sales": "فروش",
+        "earnings": "درآمد",
+        "stocks": "موجودی",
+        "status": "وضعیت"
+      },
+      "products": {
+        "classicDenimJacket": "ژاکت جین کلاسیک",
+        "slimFitChinos": "شلوار چینوی اسلیم‌فیت",
+        "organicCottonTShirt": "تی‌شرت پنبه‌ای ارگانیک",
+        "leatherAnkleBoots": "نیم‌بوت چرمی",
+        "woolBlendScarf": "شال ترکیبی پشمی"
+      },
+      "variants": {
+        "threeSizes": "۳ سایز",
+        "fourColors": "۴ رنگ",
+        "fiveColors": "۵ رنگ",
+        "sixSizes": "۶ سایز",
+        "twoColors": "۲ رنگ"
+      },
+      "categories": {
+        "jacket": "ژاکت",
+        "pants": "شلوار",
+        "tShirt": "تی‌شرت",
+        "footwear": "کفش",
+        "accessory": "لوازم جانبی"
+      },
+      "statuses": {
+        "inStock": "موجود",
+        "lowStock": "موجودی کم",
+        "outOfStock": "ناموجود"
+      }
+    }
+  },
+  "saas": {
+    "title": "نرم‌افزار به‌عنوان خدمت (SaaS)",
+    "metrics": {
+      "overview": "نمای کلی",
+      "totalRevenue": "مجموع درآمد",
+      "activeUsers": "کاربران فعال",
+      "clv": "ارزش طول عمر مشتری",
+      "cac": "هزینه جذب مشتری",
+      "weekly": "هفتگی",
+      "monthly": "ماهانه",
+      "yearly": "سالانه",
+      "filter": "فیلتر"
+    },
+    "churnRate": {
+      "title": "نرخ ریزش کاربران",
+      "subtitle": "تغییر به طرح رایگان",
+      "thanLastWeek": "نسبت به هفته گذشته",
+      "series": "نرخ ریزش",
+      "viewMore": "مشاهده بیشتر",
+      "delete": "حذف"
+    },
+    "userGrowth": {
+      "title": "رشد کاربران",
+      "subtitle": "ثبت‌نام‌های جدید از وب‌سایت و اپلیکیشن",
+      "thanLastWeek": "نسبت به هفته گذشته",
+      "series": "درآمد",
+      "viewMore": "مشاهده بیشتر",
+      "delete": "حذف"
+    },
+    "conversionFunnel": {
+      "title": "قیف تبدیل",
+      "total": "مجموع: ۱۲۰ هزار",
+      "viewMore": "مشاهده بیشتر",
+      "delete": "حذف",
+      "series": {
+        "adImpression": "نمایش آگهی",
+        "adImpressions": "نمایش‌های آگهی",
+        "websiteSession": "بازدید وب‌سایت",
+        "appDownload": "دانلود اپلیکیشن",
+        "newUsers": "کاربران جدید"
+      }
+    },
+    "recentInvoices": {
+      "title": "آخرین فاکتورها",
+      "table": {
+        "serialNo": "شماره سریال:",
+        "closeDate": "تاریخ نهایی‌شدن",
+        "user": "کاربر",
+        "amount": "مبلغ",
+        "status": "وضعیت"
+      },
+      "statuses": {
+        "complete": "تکمیل‌شده",
+        "pending": "در انتظار",
+        "cancelled": "لغوشده"
+      }
+    },
+    "productPerformance": {
+      "title": "عملکرد محصول",
+      "viewMore": "مشاهده بیشتر",
+      "delete": "حذف",
+      "tabs": {
+        "dailySales": "فروش روزانه",
+        "onlineSales": "فروش آنلاین",
+        "newUsers": "کاربران جدید"
+      },
+      "digitalProduct": "محصول دیجیتال",
+      "physicalProduct": "محصول فیزیکی",
+      "avgDailySales": "میانگین فروش روزانه",
+      "totalOnlineSales": "مجموع فروش آنلاین",
+      "addedLastMonth": "افزوده‌شده در ماه گذشته",
+      "totalNewUsers": "مجموع کاربران جدید",
+      "series": {
+        "sales": "فروش",
+        "revenue": "درآمد"
+      }
+    },
+    "activities": {
+      "title": "فعالیت‌ها",
+      "viewMore": "مشاهده بیشتر",
+      "delete": "حذف",
+      "newInvoice": "فاکتور جدید",
+      "createdInvoice": "فاکتور ایجاد کرد"
+    }
+  },
+  "logistics": {
+    "title": "لجستیک",
+    "metrics": {
+      "totalOrders": "مجموع سفارش‌ها",
+      "ordersInTransit": "سفارش‌های در حال ارسال"
+    },
+    "deliveryStatistics": {
+      "title": "آمار تحویل",
+      "subtitle": "تعداد کل تحویل‌ها: ۷۰٫۵ هزار",
+      "monthly": "ماهانه",
+      "yearly": "سالانه",
+      "shipment": "محموله",
+      "inTransit": "در حال ارسال",
+      "delivery": "تحویل"
+    },
+    "revenueEarned": {
+      "totalRevenue": "مجموع درآمد کسب‌شده",
+      "shippedQuantities": "تعداد اقلام ارسال‌شده",
+      "newSales": "فروش‌های جدید"
+    },
+    "deliveryVehicle": {
+      "title": "وسایل نقلیه تحویل",
+      "subtitle": "وسایل نقلیه فعال در مسیر",
+      "thanLastWeek": "نسبت به هفته گذشته",
+      "onRoute": "در مسیر"
+    },
+    "trackingDelivery": {
+      "title": "رهگیری مرسوله",
+      "subtitle": "آخرین تاریخچه مشاهده‌شده تحویل"
+    },
+    "trackingProgress": {
+      "trackingId": "شناسه رهگیری",
+      "inTransit": "در حال ارسال",
+      "pickedUp": "دریافت‌شده",
+      "delivered": "تحویل‌شده"
+    },
+    "deliveryMan": {
+      "courier": "پیک"
+    },
+    "deliveriesActivity": {
+      "title": "فعالیت‌های ارسال",
+      "subtitle": "پیگیری فعالیت‌های اخیر ارسال محموله‌ها",
+      "tabs": {
+        "all": "همه محموله‌ها",
+        "delivered": "تحویل‌شده",
+        "inTransit": "در حال ارسال",
+        "pending": "در انتظار",
+        "processing": "در حال پردازش"
+      },
+      "filter": {
+        "button": "فیلتر",
+        "category": "دسته‌بندی",
+        "searchCategory": "جست‌وجوی دسته‌بندی...",
+        "company": "شرکت",
+        "searchCompany": "جست‌وجوی شرکت...",
+        "apply": "اعمال"
+      },
+      "table": {
+        "orderId": "شناسه سفارش",
+        "category": "دسته‌بندی",
+        "company": "شرکت",
+        "arrivalTime": "زمان رسیدن",
+        "route": "مسیر",
+        "price": "قیمت",
+        "status": "وضعیت"
+      },
+      "categories": {
+        "furniture": "مبلمان",
+        "clothing": "پوشاک",
+        "books": "کتاب",
+        "automotive": "خودرو",
+        "electronics": "لوازم الکترونیکی",
+        "health": "سلامت",
+        "toys": "اسباب‌بازی",
+        "kitchen": "لوازم آشپزخانه",
+        "beauty": "زیبایی",
+        "sports": "ورزش"
+      },
+      "statuses": {
+        "delivered": "تحویل‌شده",
+        "inTransit": "در حال ارسال",
+        "pending": "در انتظار",
+        "processing": "در حال پردازش",
+        "canceled": "لغوشده"
+      },
+      "pagination": {
+        "showing": "نمایش",
+        "to": "تا",
+        "of": "از",
+        "page": "صفحه"
+      }
+    }
+  },
+  "finance": {
+    "totalBalanceOverview": {
+      "title": "موجودی کل",
+      "overview": "نمای کلی وجوه و دارایی‌های فعلی شما",
+      "thanLastMonth": "نسبت به ماه گذشته",
+      "primaryAccount": "حساب اصلی:",
+      "seeDetails": "مشاهده جزئیات",
+      "transfer": "انتقال",
+      "received": "دریافتی",
+      "balance": "موجودی"
+    },
+    "stats": {
+      "totalBalance": "موجودی کل",
+      "monthlyIncome": "درآمد ماهانه",
+      "totalSpent": "مجموع هزینه‌ها",
+      "savingRate": "نرخ پس‌انداز",
+      "thanLastMonth": "نسبت به ماه گذشته",
+      "goalProgress": "هدف: ۳۰٪ - ۳٫۹٪ تا رسیدن به هدف باقی مانده است"
+    },
+    "cashflow": {
+      "title": "نمای کلی جریان نقدی",
+      "totalRevenue": "کل درآمد",
+      "income": "درآمد",
+      "expense": "هزینه"
+    },
+    "spending": {
+      "title": "هزینه‌ها",
+      "yearly": "سالانه",
+      "monthly": "ماهانه",
+      "total": "مجموع",
+      "categories": {
+        "activity": "فعالیت‌ها",
+        "onlinePurchases": "خریدهای اینترنتی",
+        "groceries": "خرید مواد غذایی",
+        "digitalGoods": "محصولات دیجیتال",
+        "stationery": "لوازم‌التحریر",
+        "others": "سایر موارد"
+      }
+    },
+    "quickSend": {
+      "title": "ارسال سریع",
+      "sendFrom": "ارسال از",
+      "currency": "واحد پول",
+      "amount": "مبلغ",
+      "sendMoney": "ارسال وجه"
+    },
+    "myCards": {
+      "title": "کارت‌های من",
+      "addCard": "افزودن کارت",
+      "virtualCard": "کارت مجازی",
+      "recentTransactions": "تراکنش‌های اخیر",
+      "seeAllTransactions": "مشاهده همه تراکنش‌ها",
+      "transactions": {
+        "paymentReceived": "دریافت پرداخت",
+        "cashbackDesc": "بازگشت وجه از طرح پاداش استلار",
+        "netflixSubscription": "اشتراک نتفلیکس",
+        "netflixDesc": "هزینه اشتراک ماه سپتامبر",
+        "moneyReceived": "دریافت وجه",
+        "paypalDesc": "دریافت پرداخت از طریق پی‌پال",
+        "googleAds": "تبلیغات گوگل",
+        "googleAdsDesc": "دریافت پرداخت از تبلیغات گوگل"
+      }
+    },
+    "transactionsTable": {
+      "title": "تراکنش‌های اخیر",
+      "searchPlaceholder": "جستجو...",
+      "filter": "فیلتر",
+      "table": {
+        "orderId": "شناسه سفارش",
+        "activity": "فعالیت",
+        "price": "مبلغ",
+        "date": "تاریخ",
+        "status": "وضعیت"
+      },
+      "activities": {
+        "hotelBooking": "رزرو هتل",
+        "onlineShopping": "خرید اینترنتی",
+        "gamePurchase": "خرید بازی",
+        "utilityBillPayment": "پرداخت قبوض خدماتی",
+        "onlineCourseEnrollment": "ثبت‌نام در دوره آنلاین"
+      },
+      "statuses": {
+        "completed": "تکمیل‌شده",
+        "inProgress": "در حال انجام"
+      }
+    }
+  },
+  "hr": {
+    "header": {
+      "title": "داشبورد منابع انسانی",
+      "subtitle": "در اینجا می‌توانید از آخرین وضعیت تیم خود مطلع شوید.",
+      "dateRange": "۱۶ اوت ۲۰۲۸ - ۱۶ سپتامبر ۲۰۲۸",
+      "addMember": "افزودن عضو"
+    },
+    "quickStats": {
+      "title": "آمار سریع",
+      "monthly": "ماهانه",
+      "weekly": "هفتگی",
+      "yearly": "سالانه",
+      "thanLastMonth": "نسبت به ماه گذشته",
+      "thanLastWeek": "نسبت به هفته گذشته",
+      "thanLastYear": "نسبت به سال گذشته",
+      "totalEmployee": "تعداد کل کارکنان",
+      "activeEmployee": "کارکنان فعال",
+      "onLeave": "در مرخصی",
+      "totalPayroll": "مجموع حقوق و دستمزد"
+    },
+    "attendanceOverview": {
+      "title": "نمای کلی حضور و غیاب",
+      "monthly": "ماهانه",
+      "weekly": "هفتگی",
+      "yearly": "سالانه",
+      "days": {
+        "mon": "دوشنبه",
+        "tue": "سه‌شنبه",
+        "wed": "چهارشنبه",
+        "thu": "پنج‌شنبه",
+        "fri": "جمعه",
+        "sat": "شنبه",
+        "sun": "یکشنبه"
+      }
+    },
+    "employeeByDepartment": {
+      "title": "کارکنان بر اساس واحد سازمانی",
+      "thanLastMonth": "نسبت به ماه گذشته",
+      "viewDetails": "مشاهده جزئیات",
+      "exportData": "خروجی گرفتن از داده‌ها",
+      "departments": {
+        "engineering": "مهندسی",
+        "marketing": "بازاریابی",
+        "sales": "فروش",
+        "hr": "منابع انسانی",
+        "finance": "امور مالی",
+        "others": "سایر واحدها"
+      }
+    },
+    "interviewAndMeetings": {
+      "title": "مصاحبه‌ها و جلسات",
+      "monthYear": "ژانویه ۲۰۲۷",
+      "joinNow": "پیوستن",
+      "days": {
+        "mon": "دوشنبه",
+        "tue": "سه‌شنبه",
+        "wed": "چهارشنبه",
+        "thu": "پنج‌شنبه",
+        "fri": "جمعه",
+        "sat": "شنبه",
+        "sun": "یکشنبه"
+      },
+      "meetings": {
+        "productSync": "جلسه هماهنگی تیم محصول",
+        "frontendInterview": "مصاحبه با داوطلبان توسعه‌دهنده فرانت‌اند"
+      }
+    },
+    "jobStatistics": {
+      "title": "آمار فرصت‌های شغلی",
+      "monthly": "ماهانه",
+      "weekly": "هفتگی",
+      "yearly": "سالانه",
+      "totalJob": "مجموع فرصت‌های شغلی",
+      "activeJob": "فرصت‌های شغلی فعال",
+      "interview": "مصاحبه",
+      "hired": "استخدام‌شده"
+    },
+    "employeeGrowth": {
+      "title": "رشد تعداد کارکنان",
+      "weekly": "هفتگی",
+      "monthly": "ماهانه",
+      "yearly": "سالانه",
+      "series": "کارکنان",
+      "days": {
+        "sat": "شنبه",
+        "sun": "یکشنبه",
+        "mon": "دوشنبه",
+        "tue": "سه‌شنبه",
+        "wed": "چهارشنبه",
+        "thu": "پنج‌شنبه",
+        "fri": "جمعه"
+      }
+    },
+    "employeeDirectory": {
+      "title": "فهرست کارکنان",
+      "searchPlaceholder": "جستجو...",
+      "filter": "فیلتر",
+      "noEmployeesTitle": "هیچ کارمندی پیدا نشد",
+      "allDepartment": "همه واحدها",
+      "allStatus": "همه وضعیت‌ها",
+      "table": {
+        "users": "کارکنان",
+        "department": "واحد سازمانی",
+        "role": "سمت",
+        "status": "وضعیت",
+        "joined": "تاریخ پیوستن",
+        "action": "عملیات"
+      },
+      "departments": {
+        "all": "همه واحدها",
+        "engineering": "مهندسی",
+        "hr": "منابع انسانی",
+        "sales": "فروش",
+        "marketing": "بازاریابی",
+        "finance": "امور مالی"
+      },
+      "statuses": {
+        "all": "همه وضعیت‌ها",
+        "active": "فعال",
+        "onboarding": "در حال طی مراحل شروع همکاری",
+        "onLeave": "در مرخصی"
+      },
+      "roles": {
+        "seniorDeveloper": "توسعه‌دهنده ارشد",
+        "juniorDeveloper": "توسعه‌دهنده تازه‌کار",
+        "hrSpecialist": "کارشناس منابع انسانی",
+        "accountExecutive": "کارشناس امور مشتریان"
+      },
+      "noEmployees": "هیچ کارمندی با معیارهای انتخاب‌شده مطابقت ندارد."
+    }
+  },
+  "dashboard": {
+    "title": "داشبورد دستیار آموزشی هوشمند",
+    "description": "داشبورد سامانه پرسش‌وپاسخ آموزشی مبتنی بر معماری RAG",
+    "welcomeTitle": "به دستیار آموزشی هوشمند خوش آمدید 👋",
+    "welcomeDescription": "اسناد آموزشی خود را مدیریت کنید، از محتوای آن‌ها سؤال بپرسید و یادگیری خود را هوشمندانه‌تر پیش ببرید.",
+    "metrics": {
+      "documents": "اسناد آموزشی",
+      "documentsDescription": "تعداد اسناد پردازش‌شده",
+      "questions": "پرسش‌های ثبت‌شده",
+      "questionsDescription": "تعداد پرسش‌های شما",
+      "tools": "ابزارهای آموزشی",
+      "toolsDescription": "ابزارهای یادگیری",
+      "readyDocuments": "اسناد آماده",
+      "readyDocumentsDescription": "اسناد آماده برای پرسش‌وپاسخ",
+      "toolsCount": "۶"
+    },
+    "quickActions": {
+      "title": "دسترسی سریع",
+      "upload": "بارگذاری فایل PDF",
+      "uploadDescription": "افزودن کتاب، جزوه یا مقاله آموزشی",
+      "chat": "گفت‌وگو با اسناد",
+      "chatDescription": "پرسش از محتوای فایل‌های آموزشی",
+      "summarize": "خلاصه‌سازی محتوا",
+      "summarizeDescription": "دریافت خلاصه‌ای از مطالب آموزشی",
+      "generateQuestions": "تولید سؤال آموزشی",
+      "generateQuestionsDescription": "ساخت سؤال تستی و تشریحی"
+    },
+    "recentDocuments": {
+      "title": "اسناد آموزشی اخیر",
+      "viewAll": "مشاهده همه",
+      "emptyTitle": "هنوز سندی نمایش داده نمی‌شود",
+      "emptyDescription": "پس از بارگذاری و پردازش فایل‌های آموزشی، اسناد شما در این بخش نمایش داده خواهند شد.",
+      "uploadFirst": "بارگذاری اولین سند"
+    }
+  },
+  "profile": {
+    "pageTitle": "پروفایل من",
+    "pageDescription": "مدیریت حساب کاربری دستیار آموزشی",
+    "personalInformation": "اطلاعات شخصی",
+    "edit": "ویرایش",
+    "profilePicture": "تصویر پروفایل",
+    "studentRole": "دانشجو",
+    "roleAdmin": "مدیر",
+    "roleUser": "کاربر",
+    "username": "نام کاربری",
+    "profileUnavailable": "اطلاعات حساب کاربری در دسترس نیست",
+    "firstName": "نام",
+    "lastName": "نام خانوادگی",
+    "email": "آدرس ایمیل",
+    "bio": "درباره من",
+    "close": "بستن",
+    "saveChanges": "ذخیره تغییرات",
+    "firstNamePlaceholder": "نام خود را وارد کنید",
+    "lastNamePlaceholder": "نام خانوادگی خود را وارد کنید",
+    "emailPlaceholder": "آدرس ایمیل خود را وارد کنید",
+    "bioPlaceholder": "توضیح کوتاهی درباره خود بنویسید...",
+    "editDialog": {
+      "title": "ویرایش اطلاعات شخصی",
+      "description": "اطلاعات شخصی خود را به‌روزرسانی کنید.",
+      "profilePicture": "تصویر پروفایل",
+      "uploadProfilePicture": "انتخاب عکس پروفایل",
+      "avatarHint": "تصویر مربعی با اندازه ۲۰۰×۲۰۰ پیکسل انتخاب کنید. فرمت JPEG، PNG یا WebP."
+    },
+    "validation": {
+      "firstNameRequired": "وارد کردن نام الزامی است",
+      "lastNameRequired": "وارد کردن نام خانوادگی الزامی است",
+      "emailRequired": "وارد کردن ایمیل الزامی است",
+      "emailInvalid": "آدرس ایمیل معتبر نیست"
+    }
+  },
+  "auth": {
+    "signIn": {
+      "title": "ورود به حساب کاربری",
+      "description": "برای ادامه استفاده از دستیار آموزشی هوشمند، وارد حساب خود شوید.",
+      "email": "آدرس ایمیل",
+      "emailPlaceholder": "ایمیل خود را وارد کنید",
+      "password": "رمز عبور",
+      "passwordPlaceholder": "رمز عبور خود را وارد کنید",
+      "keepLoggedIn": "مرا به خاطر بسپار",
+      "forgotPassword": "فراموشی رمز عبور؟",
+      "submit": "ورود",
+      "submitting": "در حال ورود...",
+      "noAccount": "حساب کاربری ندارید؟",
+      "signUpLink": "ثبت‌نام",
+      "backToDashboard": "بازگشت به داشبورد"
+    },
+    "signUp": {
+      "title": "ایجاد حساب کاربری",
+      "description": "برای استفاده از دستیار آموزشی هوشمند، حساب کاربری ایجاد کنید.",
+      "firstName": "نام",
+      "firstNamePlaceholder": "نام خود را وارد کنید",
+      "lastName": "نام خانوادگی",
+      "lastNamePlaceholder": "نام خانوادگی خود را وارد کنید",
+      "email": "آدرس ایمیل",
+      "emailPlaceholder": "ایمیل خود را وارد کنید",
+      "password": "رمز عبور",
+      "passwordPlaceholder": "رمز عبور خود را وارد کنید",
+      "confirmPassword": "تکرار رمز عبور",
+      "confirmPasswordPlaceholder": "رمز عبور خود را دوباره وارد کنید",
+      "termsPrefix": "با ایجاد حساب کاربری، با",
+      "terms": "شرایط و قوانین",
+      "and": "و",
+      "privacy": "سیاست حفظ حریم خصوصی",
+      "submit": "ایجاد حساب کاربری",
+      "submitting": "در حال ایجاد حساب...",
+      "haveAccount": "قبلاً حساب کاربری دارید؟",
+      "signInLink": "ورود",
+      "backToDashboard": "بازگشت به داشبورد"
+    },
+    "social": {
+      "signInWith": "ورود با",
+      "signUpWith": "ثبت‌نام با"
+    },
+    "divider": "یا",
+    "passwordVisibility": {
+      "show": "نمایش رمز عبور",
+      "hide": "مخفی کردن رمز عبور",
+      "showConfirm": "نمایش تکرار رمز عبور",
+      "hideConfirm": "مخفی کردن تکرار رمز عبور"
+    },
+    "validation": {
+      "emailRequired": "وارد کردن ایمیل الزامی است",
+      "emailInvalid": "لطفاً یک آدرس ایمیل معتبر وارد کنید",
+      "passwordRequired": "وارد کردن رمز عبور الزامی است",
+      "firstNameRequired": "وارد کردن نام الزامی است",
+      "lastNameRequired": "وارد کردن نام خانوادگی الزامی است",
+      "passwordMin": "رمز عبور باید حداقل ۸ نویسه داشته باشد",
+      "confirmPasswordRequired": "لطفاً رمز عبور را تکرار کنید",
+      "passwordsMismatch": "رمز عبور و تکرار آن یکسان نیستند",
+      "termsRequired": "پذیرش شرایط و قوانین الزامی است"
+    },
+    "metadata": {
+      "signInTitle": "ورود | دستیار آموزشی هوشمند",
+      "signInDescription": "ورود به حساب کاربری دستیار آموزشی هوشمند",
+      "signUpTitle": "ایجاد حساب کاربری | دستیار آموزشی هوشمند",
+      "signUpDescription": "ایجاد حساب کاربری در دستیار آموزشی هوشمند"
+    }
+  },
+  "upload": {
+    "pageTitle": "آپلود سند | دستیار هوشمند آموزشی",
+    "pageDescription": "آپلود اسناد آموزشی برای پردازش و پرسش‌وپاسخ هوشمند",
+    "breadcrumb": "آپلود سند",
+    "mainTitle": "افزودن سند آموزشی",
+    "mainDescription": "فایل‌های آموزشی خود را برای پردازش و استفاده در سامانه بارگذاری کنید.",
+    "dropHere": "فایل را اینجا رها کنید",
+    "uploadHeading": "فایل آموزشی خود را بارگذاری کنید",
+    "dropDescription": "فایل PDF را بکشید و در این قسمت رها کنید یا از طریق دکمه زیر انتخاب نمایید.",
+    "selectFile": "انتخاب فایل",
+    "allowedFormat": "فرمت مجاز: PDF",
+    "maxSize": "حداکثر حجم: ۲۰ مگابایت",
+    "maxFiles": "حداکثر تعداد: ۱ فایل",
+    "removeFile": "حذف فایل",
+    "processingDescription": "پس از انتخاب فایل، سند به Backend ارسال می‌شود تا متن آن استخراج، پاک‌سازی، قطعه‌بندی و در پایگاه داده برداری ذخیره شود.",
+    "guideTitle": "راهنمای بارگذاری",
+    "guideDescription": "نکات مهم برای انتخاب سند آموزشی",
+    "formatTitle": "فرمت فایل",
+    "formatDescription": "فقط اسناد با فرمت PDF در این بخش پذیرفته می‌شوند.",
+    "sizeTitle": "حجم فایل",
+    "sizeDescription": "حجم هر سند نباید بیشتر از ۲۰ مگابایت باشد.",
+    "qualityTitle": "کیفیت سند",
+    "qualityDescription": "برای استخراج دقیق‌تر متن، از فایل‌های PDF دارای متن قابل انتخاب استفاده کنید.",
+    "importantTitle": "نکته مهم",
+    "importantDescription": "پس از ارسال، سند توسط سامانه پردازش و قطعه‌های آن در پایگاه داده ذخیره می‌شوند.",
+    "errors": {
+      "pdfOnly": "فقط فایل‌های PDF قابل قبول هستند.",
+      "maxSize": "حجم فایل نباید بیشتر از ۲۰ مگابایت باشد.",
+      "invalidFile": "فایل انتخاب‌شده معتبر نیست. لطفاً یک فایل PDF با حجم کمتر از ۲۰ مگابایت انتخاب کنید."
+    },
+    "uploadButton": "ارسال و پردازش سند",
+    "processing": "در حال ارسال و پردازش فایل...",
+    "success": "سند با موفقیت پردازش و در پایگاه داده ذخیره شد.",
+    "processingError": "پردازش سند ناموفق بود",
+    "resultChunks": "تعداد قطعه‌های ایجادشده:",
+    "resultStored": "تعداد قطعه‌های ذخیره‌شده:"
+  },
+  "documents": {
+    "pageTitle": "اسناد آموزشی",
+    "pageDescription": "مدیریت اسناد آموزشی",
+    "listTitle": "کتابخانه اسناد",
+    "listDescription": "مشاهده، جست‌وجو و مدیریت اسناد بارگذاری‌شده",
+    "searchPlaceholder": "جست‌وجوی اسناد...",
+    "delete": "حذف سند",
+    "emptyTitle": "سندی یافت نشد",
+    "emptyDescription": "عبارت جست‌وجو یا فیلتر وضعیت را تغییر دهید.",
+    "summary": {
+      "total": "تعداد کل اسناد",
+      "ready": "اسناد آماده",
+      "processing": "در حال پردازش"
+    },
+    "filters": {
+      "all": "همه وضعیت‌ها"
+    },
+    "status": {
+      "ready": "آماده",
+      "processing": "در حال پردازش",
+      "failed": "ناموفق"
+    },
+    "columns": {
+      "file": "نام فایل",
+      "size": "حجم فایل",
+      "date": "تاریخ بارگذاری",
+      "status": "وضعیت",
+      "actions": "عملیات"
+    },
+    "deleteConfirm": "آیا مطمئن هستید که می‌خواهید درخواست حذف این سند را ثبت کنید؟",
+    "deleteQueued": "درخواست حذف سند ثبت شد. پاک‌سازی نهایی توسط پردازشگر پس‌زمینه انجام می‌شود.",
+    "deleteCompleted": "حذف این سند قبلاً تکمیل شده است.",
+    "totalDocuments": "مجموع اسناد",
+    "totalChunks": "مجموع بخش‌ها",
+    "totalPages": "مجموع صفحات",
+    "loadError": "بارگذاری اسناد ناموفق بود.",
+    "deleteRejected": "درخواست حذف سند پذیرفته نشد.",
+    "deleteError": "حذف سند انجام نشد.",
+    "loading": "در حال بارگذاری اسناد...",
+    "noDocuments": "سندی پیدا نشد",
+    "uploadPdfHint": "برای شروع، یک سند PDF بارگذاری کنید.",
+    "file": "نام فایل",
+    "pages": "صفحات",
+    "chunks": "بخش‌ها"
+  },
+  "chat": {
+    "pageTitle": "گفت‌وگو با اسناد",
+    "pageDescription": "پرسش از محتوای اسناد آموزشی",
+    "chatTitle": "دستیار اسناد",
+    "chatDescription": "از سند انتخاب‌شده پرسش بپرسید و پاسخ دریافت کنید",
+    "documentLabel": "انتخاب سند",
+    "assistantName": "دستیار هوشمند آموزشی",
+    "welcomeMessage": "سلام! یک سند انتخاب کنید و درباره محتوای آن سؤال بپرسید.",
+    "thinking": "در حال دریافت پاسخ از دستیار هوشمند...",
+    "error": "دریافت پاسخ با خطا مواجه شد.",
+    "demoAnswer": "این یک پاسخ نمونه برای پیش‌نمایش رابط کاربری است. پس از اتصال Backend مبتنی بر RAG، پاسخ‌ها از محتوای سند تولید خواهند شد.",
+    "sourceLabel": "منبع",
+    "pageLabel": "صفحه",
+    "questionPlaceholder": "سؤالتان را درباره سند بنویسید...",
+    "send": "ارسال",
+    "inputHint": "Enter برای ارسال · Shift + Enter برای رفتن به خط بعد",
+    "allDocuments": "همه اسناد",
+    "noDocuments": "سند پردازش‌شده‌ای موجود نیست",
+    "documentsLoading": "در حال بارگذاری اسناد...",
+    "chunkLabel": "بخش"
+  },
+  "admin": {
+    "title": "پنل مدیریت",
+    "subtitle": "مدیریت کاربران و نظارت بر وضعیت سامانه",
+    "refresh": "به‌روزرسانی",
+    "loading": "در حال بارگذاری...",
+    "loadError": "بارگذاری اطلاعات پنل مدیریت با مشکل مواجه شد.",
+    "retry": "تلاش مجدد",
+    "accessChecking": "در حال بررسی دسترسی...",
+    "accessError": "دریافت سطح دسترسی با خطا مواجه شد. لطفاً دوباره تلاش کنید.",
+    "accessRetry": "تلاش مجدد",
+    "stats": {
+      "users": "کل کاربران",
+      "documents": "کل اسناد",
+      "conversations": "کل گفتگوها",
+      "messages": "کل پیام‌ها"
+    },
+    "documents": {
+      "title": "وضعیت اسناد",
+      "uploaded": "بارگذاری‌شده",
+      "processing": "در حال پردازش",
+      "processed": "پردازش‌شده"
+    },
+    "users": {
+      "title": "مدیریت کاربران",
+      "total": "تعداد کاربران",
+      "username": "نام کاربری",
+      "email": "ایمیل",
+      "role": "نقش",
+      "createdAt": "تاریخ عضویت",
+      "empty": "هیچ کاربری برای نمایش وجود ندارد.",
+      "page": "صفحه",
+      "previous": "قبلی",
+      "next": "بعدی",
+      "roles": {
+        "admin": "مدیر",
+        "user": "کاربر"
+      }
+    }
+  }
+}

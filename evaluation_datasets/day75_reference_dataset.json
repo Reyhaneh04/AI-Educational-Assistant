@@ -1,0 +1,155 @@
+{
+  "dataset_name": "Day 75 Initial Bilingual RAG Evaluation Dataset",
+  "version": "1.0",
+  "document_id": "ba8b54dc576e43d7a8d1f9c469bca66b",
+  "document_name": "English_Educational_Embedding_Test.pdf",
+  "total_questions": 12,
+  "languages": [
+    "en",
+    "fa"
+  ],
+  "categories": [
+    "consultation",
+    "corruption",
+    "freedom",
+    "mercy_forbearance",
+    "political_principles",
+    "wisdom"
+  ],
+  "data": [
+    {
+      "id": "D75-EN-001",
+      "document_id": "ba8b54dc576e43d7a8d1f9c469bca66b",
+      "language": "en",
+      "category": "political_principles",
+      "question": "What are the positive principles of political practice?",
+      "reference_answer": "Positive principles include justice, honesty, consultation, compassion, respect for human dignity, and public service.",
+      "source_pages": [
+        1
+      ]
+    },
+    {
+      "id": "D75-FA-001",
+      "document_id": "ba8b54dc576e43d7a8d1f9c469bca66b",
+      "language": "fa",
+      "category": "political_principles",
+      "question": "اصول مثبت در عمل سیاسی کدام‌اند؟",
+      "reference_answer": "اصول مثبت شامل عدالت، صداقت، مشورت، شفقت، احترام به کرامت انسانی و خدمت به مردم است.",
+      "source_pages": [
+        1
+      ]
+    },
+    {
+      "id": "D75-EN-002",
+      "document_id": "ba8b54dc576e43d7a8d1f9c469bca66b",
+      "language": "en",
+      "category": "consultation",
+      "question": "How does consultation improve political decisions?",
+      "reference_answer": "Consultation allows leaders to seek advice from knowledgeable, trustworthy, and experienced people. Listening to different viewpoints can reduce errors and improve public policy.",
+      "source_pages": [
+        1
+      ]
+    },
+    {
+      "id": "D75-FA-002",
+      "document_id": "ba8b54dc576e43d7a8d1f9c469bca66b",
+      "language": "fa",
+      "category": "consultation",
+      "question": "مشورت چگونه تصمیم‌های سیاسی را بهبود می‌بخشد؟",
+      "reference_answer": "مشورت به رهبران امکان می‌دهد از افراد آگاه، قابل اعتماد و باتجربه نظرخواهی کنند. گوش دادن به دیدگاه‌های مختلف می‌تواند خطاها را کاهش دهد و کیفیت سیاست‌گذاری عمومی را بهبود بخشد.",
+      "source_pages": [
+        1
+      ]
+    },
+    {
+      "id": "D75-EN-003",
+      "document_id": "ba8b54dc576e43d7a8d1f9c469bca66b",
+      "language": "en",
+      "category": "freedom",
+      "question": "What limits should be placed on freedom?",
+      "reference_answer": "Freedom should be exercised with respect for the rights, safety, and dignity of others. Individual liberty should be protected while preventing harm and injustice.",
+      "source_pages": [
+        1
+      ]
+    },
+    {
+      "id": "D75-FA-003",
+      "document_id": "ba8b54dc576e43d7a8d1f9c469bca66b",
+      "language": "fa",
+      "category": "freedom",
+      "question": "چه محدودیت‌هایی باید برای آزادی در نظر گرفته شود؟",
+      "reference_answer": "آزادی باید با احترام به حقوق، امنیت و کرامت دیگران اعمال شود. آزادی فردی باید حفظ شود، در حالی که از آسیب و بی‌عدالتی جلوگیری می‌شود.",
+      "source_pages": [
+        1
+      ]
+    },
+    {
+      "id": "D75-EN-004",
+      "document_id": "ba8b54dc576e43d7a8d1f9c469bca66b",
+      "language": "en",
+      "category": "wisdom",
+      "question": "What is the difference between theoretical and practical wisdom?",
+      "reference_answer": "Theoretical wisdom concerns understanding ideas, principles, and reality. Practical wisdom concerns applying knowledge to action and making sound decisions in real situations.",
+      "source_pages": [
+        2
+      ]
+    },
+    {
+      "id": "D75-FA-004",
+      "document_id": "ba8b54dc576e43d7a8d1f9c469bca66b",
+      "language": "fa",
+      "category": "wisdom",
+      "question": "تفاوت حکمت نظری و حکمت عملی چیست؟",
+      "reference_answer": "حکمت نظری به درک ایده‌ها، اصول و واقعیت مربوط می‌شود. حکمت عملی به کاربرد دانش در عمل و اتخاذ تصمیم‌های درست در موقعیت‌های واقعی مربوط است.",
+      "source_pages": [
+        2
+      ]
+    },
+    {
+      "id": "D75-EN-005",
+      "document_id": "ba8b54dc576e43d7a8d1f9c469bca66b",
+      "language": "en",
+      "category": "mercy_forbearance",
+      "question": "How are mercy and forbearance expressed in human behavior?",
+      "reference_answer": "Mercy is expressed through kindness, compassion, forgiveness, patience, and helping vulnerable people. Forbearance is expressed through patience and tolerance during disagreement or difficulty.",
+      "source_pages": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "D75-FA-005",
+      "document_id": "ba8b54dc576e43d7a8d1f9c469bca66b",
+      "language": "fa",
+      "category": "mercy_forbearance",
+      "question": "رحمت و بردباری چگونه در رفتار انسان بیان می‌شوند؟",
+      "reference_answer": "رحمت از طریق مهربانی، شفقت، بخشش، صبر و کمک به افراد آسیب‌پذیر بیان می‌شود. بردباری از طریق صبر و تحمل هنگام اختلاف‌نظر یا مواجهه با دشواری‌ها نشان داده می‌شود.",
+      "source_pages": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "D75-EN-006",
+      "document_id": "ba8b54dc576e43d7a8d1f9c469bca66b",
+      "language": "en",
+      "category": "corruption",
+      "question": "How can the pursuit of power lead to corruption?",
+      "reference_answer": "Seeking power mainly for personal benefit can lead to manipulation, oppression, and disregard for public needs. Ethical leadership requires self-restraint and accountability.",
+      "source_pages": [
+        2
+      ]
+    },
+    {
+      "id": "D75-FA-006",
+      "document_id": "ba8b54dc576e43d7a8d1f9c469bca66b",
+      "language": "fa",
+      "category": "corruption",
+      "question": "طلب قدرت چگونه می‌تواند به فساد منجر شود؟",
+      "reference_answer": "طلب قدرت عمدتاً برای منفعت شخصی می‌تواند به دستکاری، ستم و بی‌توجهی به نیازهای عمومی منجر شود. رهبری اخلاقی به خویشتن‌داری و پاسخ‌گویی نیاز دارد.",
+      "source_pages": [
+        2
+      ]
+    }
+  ]
+}

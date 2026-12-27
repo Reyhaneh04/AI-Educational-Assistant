@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="flag-icons-ir" viewBox="0 0 512 512">
+  <path fill="#239f40" d="M0 0h512v170.67H0z"></path>
+  <path fill="#fff" d="M0 170.67h512v170.66H0z"></path>
+  <path fill="#da0000" d="M0 341.33h512V512H0z"></path>
+  <g fill="#da0000" transform="translate(256 256)">
+    <path d="M0-48c-8 15-18 24-18 39 0 12 8 21 18 21s18-9 18-21C18-24 8-33 0-48z"></path>
+    <path d="M-7 12h14v42H-7z"></path>
+    <path d="M-25 18c-13-8-22-19-24-31 13 3 25 11 32 22z"></path>
+    <path d="M25 18c13-8 22-19 24-31-13 3-25 11-32 22z"></path>
+  </g>
+</svg>

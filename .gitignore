@@ -7,3 +7,30 @@ __pycache__/
 *.pyc
 .env
 .vscode/
+# Local databases and runtime data
+chroma_db/
+logs/
+recovery_export_*.json
+
+# Python environments and test/cache artifacts
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Python generated files
+*.py[cod]
+
+# Frontend generated dependencies and builds
+frontend-template/node_modules/
+frontend-template/dist/
+frontend-template/dist-ssr/
+
+# Local runtime logs
+*.log
+
+# Local environment files
+.env.*
+!.env.example
