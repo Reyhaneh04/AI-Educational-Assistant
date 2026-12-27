@@ -34,3 +34,7 @@ frontend-template/dist-ssr/
 # Local environment files
 .env.*
 !.env.example
+
+# GitHub Pages demo build
+
+frontend-template/dist-demo/
