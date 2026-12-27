@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import { Link } from "react-router";
 import { PageMeta } from "@/components/shared/page-meta";
 import { useLocale, useTranslations } from "@/i18n";
 import {
@@ -287,9 +288,9 @@ export default function EcommercePage() {
 
           <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 xl:grid-cols-4">
             {quickActions.map((action) => (
-              <a
+              <Link
                 key={action.title}
-                href={action.href}
+                to={action.href}
                 className={
                   "group rounded-2xl border p-5 shadow-sm transition-all duration-200 hover:-translate-y-1 hover:shadow-md " +
                   action.style
@@ -315,7 +316,7 @@ export default function EcommercePage() {
                 <div className={"mt-4 text-xs font-semibold " + action.accent}>
                   {isFa ? "شروع کنید ←" : "Get started →"}
                 </div>
-              </a>
+              </Link>
             ))}
           </div>
         </div>
@@ -406,9 +407,9 @@ export default function EcommercePage() {
                   "bg-pink-100 text-pink-600 dark:bg-pink-900/60 dark:text-pink-400",
               },
             ].map((tool) => (
-              <a
+              <Link
                 key={tool.id}
-                href="/tools"
+                to="/tools"
                 className={`group rounded-2xl border p-5 shadow-sm transition-all duration-200 hover:-translate-y-1 hover:shadow-md ${tool.style}`}
               >
                 <div className="flex items-center justify-between">
@@ -434,7 +435,7 @@ export default function EcommercePage() {
                 <div className="mt-4 border-t border-gray-200/70 pt-4 text-xs font-semibold text-indigo-600 dark:border-gray-800 dark:text-indigo-400">
                   {isFa ? "شروع استفاده ←" : "Get Started →"}
                 </div>
-              </a>
+              </Link>
             ))}
           </div>
         </section>
@@ -452,12 +453,12 @@ export default function EcommercePage() {
               </h2>
             </div>
 
-            <a
-              href="/documents"
+            <Link
+              to="/documents"
               className="rounded-lg bg-indigo-100 px-3 py-2 text-sm font-semibold text-indigo-700 transition-colors hover:bg-indigo-200 dark:bg-indigo-900/50 dark:text-indigo-300 dark:hover:bg-indigo-900"
             >
               {t("recentDocuments.viewAll")}
-            </a>
+            </Link>
           </div>
 
           {apiError && (
@@ -508,12 +509,12 @@ export default function EcommercePage() {
                       {document.statusLabel}
                     </span>
 
-                    <a
-                      href="/documents"
+                    <Link
+                      to="/documents"
                       className="text-sm font-semibold text-indigo-600 dark:text-indigo-400"
                     >
                       {t("recentDocuments.viewAll")}
-                    </a>
+                    </Link>
                   </div>
                 </div>
               ))}
@@ -532,12 +533,12 @@ export default function EcommercePage() {
                 {t("recentDocuments.emptyDescription")}
               </p>
 
-              <a
-                href="/upload"
+              <Link
+                to="/upload"
                 className="mt-5 inline-flex items-center gap-2 rounded-xl bg-gradient-to-r from-violet-600 to-indigo-600 px-5 py-3 text-sm font-semibold text-white shadow-md shadow-indigo-500/20"
               >
                 📤 {t("recentDocuments.uploadFirst")}
-              </a>
+              </Link>
             </div>
           )}
         </div>
