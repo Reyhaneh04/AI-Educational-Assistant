@@ -2,6 +2,16 @@
 
 An AI-powered educational platform for asking questions about educational PDF documents using Large Language Models (LLMs) and Retrieval-Augmented Generation (RAG).
 
+## 🌐 Live Demo
+
+You can explore the interactive frontend demo here:
+
+👉 [AI Educational Assistant - Live Demo](https://reyhaneh04.github.io/AI-Educational-Assistant/demo.html)
+
+> Note: This is a frontend demonstration with simulated data.
+> Backend services, database operations, and real authentication
+> are not connected in this online demo.
+
 ## Project Overview
 
 **Academic project title:**
