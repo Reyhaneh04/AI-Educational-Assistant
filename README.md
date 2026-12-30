@@ -1,4 +1,4 @@
-﻿# AI Educational Assistant
+# AI Educational Assistant
 
 An AI-powered educational platform for asking questions about educational PDF documents using Large Language Models (LLMs) and Retrieval-Augmented Generation (RAG).
 
@@ -330,3 +330,23 @@ Never publish private documents, database contents, API keys, or local `.env` fi
 ## License
 
 No license has been specified yet. Distribution and reuse permissions should be clarified before publishing under an open-source license.
+
+## 🎬 Project Demonstration
+
+Explore the AI Educational Assistant through the demonstration videos below.
+
+### 🇮🇷 Persian Demo
+
+[▶ Watch the Persian Demonstration](docs/videos/Persian-Demo.mp4)
+
+### 🇬🇧 English Demo
+
+[▶ Watch the English Demonstration](docs/videos/English-Demo.mp4)
+
+Both videos demonstrate the main features of the application:
+
+- User Dashboard
+- PDF Document Management
+- AI-powered Document Question Answering
+- Educational Tools
+- Administration Panel
